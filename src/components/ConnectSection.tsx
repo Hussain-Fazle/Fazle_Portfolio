@@ -183,7 +183,7 @@ export function ConnectSection() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Alex Morgan"
-                        className="h-11 w-full rounded-xl border border-white/12 bg-white/5 px-3.5 text-[14px] text-white placeholder:text-white/35 focus:border-accent"
+                        className="h-11 w-full rounded-xl border border-white/12 bg-white/5 px-3.5 text-[14px] text-white placeholder:text-white/35 transition-colors focus:border-accent focus:outline-0 focus-visible:border-accent focus-visible:outline-0"
                       />
                     </div>
                     <div>
@@ -200,7 +200,7 @@ export function ConnectSection() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="alex@company.com"
-                        className="h-11 w-full rounded-xl border border-white/12 bg-white/5 px-3.5 text-[14px] text-white placeholder:text-white/35 focus:border-accent"
+                        className="h-11 w-full rounded-xl border border-white/12 bg-white/5 px-3.5 text-[14px] text-white placeholder:text-white/35 transition-colors focus:border-accent focus:outline-0 focus-visible:border-accent focus-visible:outline-0"
                       />
                     </div>
                   </div>
@@ -219,13 +219,13 @@ export function ConnectSection() {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Tell me about your stack, timeline, or role..."
-                      className="w-full rounded-xl border border-white/12 bg-white/5 p-3.5 text-[14px] text-white placeholder:text-white/35 focus:border-accent"
+                      className="w-full rounded-xl border border-white/12 bg-white/5 p-3.5 text-[14px] text-white placeholder:text-white/35 transition-colors focus:border-accent focus:outline-0 focus-visible:border-accent focus-visible:outline-0"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-6 text-[15px] font-medium text-accent-foreground transition-transform hover:opacity-90 active:scale-[0.99]"
+                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-6 text-[15px] font-medium text-accent-foreground transition-transform hover:opacity-90 active:scale-[0.99] focus-visible:outline-1 focus-visible:outline-offset-2"
                   >
                     <span>Send Message</span>
                     <Send className="h-4 w-4" aria-hidden="true" />
